@@ -1,3 +1,9 @@
 {
-  "install": "npm ci"
+  "install": "npm ci",
+  "terminals": [
+    {
+      "name": "vite",
+      "command": "npm run dev -- --host 127.0.0.1 --port 5173"
+    }
+  ]
 }
